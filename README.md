@@ -21,11 +21,6 @@
   <img src="https://img.shields.io/badge/Vercel-%23000000.svg?logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
-<p>
-  🇨🇱 Desarrollador de software enfocado en aplicaciones de negocio y desarrollo de videojuegos.  
-  Actualmente trabajando y experimentando con tecnologías .NET, web y Unity, las badges de arriba son las cosas con las que he experimentado y/o trabajado formalmente
-</p>
-
 ### ⚙️ &nbsp;GitHub Analytics
 
 <p align="center">
